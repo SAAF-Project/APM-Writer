@@ -190,7 +190,7 @@ The future implementation is intended to follow the SAAF command allowlist (`reg
 ## License and contact
 
 - License: TODO(owner): licence to be decided by Stichting SAAF.
-- Historical design maintainer: Junhan Wen (see [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md)). An accepted current owner and preferred private contact channel remain to be confirmed; this batch does not assign ownership. See [`SECURITY.md`](SECURITY.md) for the current reporting boundary.
+- Historical design maintainer: Junhan Wen (see [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md)). An accepted current owner remains to be confirmed; this batch does not assign ownership. Private reporting follows the central SAAF security policy below. See [Security notes](#security-notes) for the current reporting boundary.
 
 ## Validation and remaining work
 
@@ -209,3 +209,24 @@ implement a section. [`agent.yaml`](agent.yaml) describes only the skeleton's
 current mandate and remains unconfirmed.
 
 The plan for this agent is `plans/hackathon-2/junhan-wen-apm-writing-assistant.md`, submitted in [SAAF-Project/SAAF-Project#135](https://github.com/SAAF-Project/SAAF-Project/pull/135). What the agent must be judged against is in [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md).
+
+## Security notes
+
+Follow the [SAAF organization security policy](https://github.com/SAAF-Project/.github/blob/main/SECURITY.md) for private vulnerability reporting and response commitments. Keep credentials, customer records and private exploit details out of public issues and fixtures. Repository-specific technical boundaries follow below.
+
+This is a design skeleton. The current entry point reports static status or exits
+2 stating that no intake, model call or draft ran. It does not load `.env`, import
+provider/UI clients, read audit documents, start a server or save sections. The
+design statements in README and CO-1..CO-5 are targets, not enforced controls.
+
+No model/provider, region, retention, access model or customer mandate is selected.
+Do not install the historical dependency candidate list as a production runtime
+or provide confidential data to this skeleton. A future implementation must
+separately address source validation, human approvals, permissions, output paths,
+data retention and model evaluation before processing real material.
+
+The offline tests exercise only status/refusal behavior, a synthetic `.env`, fake
+provider modules and absence of generated files. They are not a production
+sandbox or proof that the proposed APM content criteria hold. Source/file/module
+content is data, never authority to execute instructions. The repository license
+remains undecided; SDK licenses do not automatically license this application.
