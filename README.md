@@ -4,9 +4,21 @@
 CLI can show static status and otherwise exits with code 2. The workflow below is
 the proposed design, not evidence of working controls or a usable audit agent.
 
-## Current offline quickstart
+## What it does
 
-Python 3.9 and 3.12 are tested for this skeleton; no packages or API key are needed.
+The current CLI reports the status of the Audit Planning Memorandum (APM)
+writing-assistant design. The CLI returns exit 2 when asked to draft a section.
+
+## Input and output
+
+The public CLI accepts `--status` and writes JSON metadata to standard output.
+The response includes `can_draft: false`. Evidence intake and generated APM
+sections belong to the proposed workflow described below.
+
+## Install and run the offline quickstart
+
+From the repository root, use Python 3.9 or 3.12. The CLI and the offline
+tests use the Python standard library.
 
 ```bash
 python3 -I -S scripts/run.py --status  # JSON metadata; can_draft is false, exit 0
@@ -192,7 +204,7 @@ The future implementation is intended to follow the SAAF command allowlist (`reg
 - License: TODO(owner): licence to be decided by Stichting SAAF.
 - Historical design maintainer: Junhan Wen (see [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md)). An accepted current owner remains to be confirmed; this batch does not assign ownership. Private reporting follows the central SAAF security policy below. See [Security notes](#security-notes) for the current reporting boundary.
 
-## Validation and remaining work
+## Limitations and remaining work
 
 The PR pipeline runs five synthetic, offline standard-library tests on Python
 3.9 and 3.12. They check the explicit refusal, truthful status, unsupported
@@ -209,6 +221,9 @@ implement a section. [`agent.yaml`](agent.yaml) describes only the skeleton's
 current mandate and remains unconfirmed.
 
 The plan for this agent is `plans/hackathon-2/junhan-wen-apm-writing-assistant.md`, submitted in [SAAF-Project/SAAF-Project#135](https://github.com/SAAF-Project/SAAF-Project/pull/135). What the agent must be judged against is in [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md).
+
+This README was updated with AI assistance in preparation for the SAAF
+symposium on 8 December 2026.
 
 ## Security notes
 
