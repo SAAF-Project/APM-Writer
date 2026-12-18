@@ -201,7 +201,7 @@ The future implementation is intended to follow the SAAF command allowlist (`reg
 
 ## License and contact
 
-- License: The [MIT licence](LICENSE) covers Mathijs Schouten’s own contributions. Other authors retain their rights.
+- License: SAAF uses the [MIT licence](LICENSE) for its original work. See [coverage and exceptions](NOTICE.md) for the contributions covered here. Other authors retain their rights.
 - Historical design maintainer: Junhan Wen (see [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md)). An accepted current owner remains to be confirmed; this batch does not assign ownership. Private reporting follows the central SAAF security policy below. See [Security notes](#security-notes) for the current reporting boundary.
 
 ## Limitations and remaining work
