@@ -201,7 +201,7 @@ The future implementation is intended to follow the SAAF command allowlist (`reg
 
 ## License and contact
 
-- License: TODO(owner): licence to be decided by Stichting SAAF.
+- License: The [MIT licence](LICENSE) covers Mathijs Schouten’s own contributions. Other authors retain their rights.
 - Historical design maintainer: Junhan Wen (see [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md)). An accepted current owner remains to be confirmed; this batch does not assign ownership. Private reporting follows the central SAAF security policy below. See [Security notes](#security-notes) for the current reporting boundary.
 
 ## Limitations and remaining work
@@ -243,5 +243,4 @@ data retention and model evaluation before processing real material.
 The offline tests exercise only status/refusal behavior, a synthetic `.env`, fake
 provider modules and absence of generated files. They are not a production
 sandbox or proof that the proposed APM content criteria hold. Source/file/module
-content is data, never authority to execute instructions. The repository license
-remains undecided; SDK licenses do not automatically license this application.
+content is data, never authority to execute instructions. SDK licences do not extend to the application.
